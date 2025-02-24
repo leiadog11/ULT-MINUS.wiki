@@ -12,6 +12,26 @@
 
 <img src="https://github.com/user-attachments/assets/02b9beb7-7f46-4a2a-9514-d91ecc1203f8" width="200">
 
+* Quirk 1: When Mario is about to die once per stock, he will cancel his knockback and instead shrink down to small Mario
+* Quirk 2: Mario has a coin counter, when he reaches 100 coins, he will gain a new stock
+* Jab 2: Cancellable
+* Forward Tilt: Pops up
+* Down Tilt: Spikes
+* Up Tilt: Better scoop, slightly faster, scoops
+* (NEW) Dash Attack 2: Press A during Dash Attack to cancel into Dash Attack 2 which is his old down smash, will keep his momentum
+* Forward Smash: Now has a charging multi-hit where he charges the fire in front of. He can cancel this charge with shield. If you fully charge the smash attack, it will explode twice.
+* (NEW) Down Smash: Spin from Galaxy, hits on both sides, fast, good kill power, can move slightly on the ground
+* Up Smash: Faster and invincible 
+* Neutral Air: Way faster, soft hit only
+* Forward Air: Hold A to charge in the air, when fully charged, the sweet spot will freeze and spike the enemy
+* Back Air: Boosts him forward in the air
+* (NEW) Down Air: Spin from Galaxy in the air, boosts him up slightly, fast, good kill power on the side
+* Neutral B: Chance to be an iceball that will freeze the enemy
+* Other 1: Pummel gains coins
+* Other 2: Footstool spikes and gives coin
+* Other 3: Crouch keeps momentum and slides across ground
+
+
 # Luigi
 
 <img src="https://github.com/user-attachments/assets/4f545562-ad44-4473-8df1-cd3d0167272f" width="200">
@@ -45,6 +65,7 @@
 * Other 2: Wall stick now has a spike hitbox
 * Other 3: Side taunt can be used in the air with a spike hitbox, you can also move while using side taunt and can cancel anytime
 * Other 4: Down taunt buries on stage
+* Other 5: Crouch keeps momentum and slides across ground
 
 # Captain Falcon
 
@@ -102,7 +123,7 @@
 
 * Quirk 1: This is the turbo mode character, all neutral moves cancellable whenever
 * Quirk 2: All moves are electric moves, they all deal self inflicting damage
-* Quirk 3: Once Pichu reaches 150%, they will explode and die, the explosion is a strong kill move
+* Quirk 3: Once Pichu reaches 150%, they will explode and die
 * Jab: Briefly stuns
 * Forward Tilt: More kill power
 * Down Tilt: Less kbg
