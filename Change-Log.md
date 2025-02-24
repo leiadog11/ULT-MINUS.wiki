@@ -1,5 +1,5 @@
 
-![World](https://github.com/user-attachments/assets/208a14a3-0064-4257-822f-a9d89ef2bbe3 =250x)
+![World](https://github.com/user-attachments/assets/208a14a3-0064-4257-822f-a9d89ef2bbe3 | width=100)
 
 # Universal Changes
 * All DAFT’s have 1 kb
