@@ -92,4 +92,166 @@
 * Other 1: When Puff rises with shield break, there is now an insta kill hitbox on it
 * Other 2: Can move around during deflate taunt and cancel at any time
 
+# Pichu
+
+<img src="https://github.com/user-attachments/assets/12b04577-1614-49c0-a155-3abbe2695db2" width="200">
+
+* Quirk 1: This is the turbo mode character, all neutral moves cancellable whenever
+* Quirk 2: All moves are electric moves, they all deal self inflicting damage
+* Quirk 3: Once Pichu reaches 150%, they will explode and die, the explosion is a strong kill move
+* Jab: Briefly stuns
+* Forward Tilt: More kill power
+* Down Tilt: Less kbg
+* Neutral B: Aerial version now stays in place for some time. Only allowed 3 at once.
+* (NEW) Side B: Volt Tackle. Charges electricity and then zips forwards as a ball of electricity, multi hitting and then leading into a strong final hit
+* Up B: No longer puts in special fall, one quick zip per input
+* Throws: All throws have low kb except back throw is a kill throw
+* Other 1: Down taunt heals
+
+# Falco
+
+<img src="https://github.com/user-attachments/assets/17f7f10b-ec70-46e4-a7ab-668d7631947f" width="200">
+
+* Quirk 1: All aerials and down tilt shoot lasers, throws also shoot more lasers
+* Rapid Jab: Can move during rapid jab
+* Forward Tilt: Sends in
+* Down Tilt: Full sweetspot
+* Up Tilt: Slightly faster
+* Dash Attack: Faster, dash cancellable
+* Forward Smash: Long lingering 2 frame hitbox
+* Down Smash: Full body invincibility, feet send in opposite directions
+* Neutral Air: Slower, propels falco forwards
+* Up Air: Hold Attack to continue spinning and shooting lasers
+* Down Air: Melee down air
+* Neutral B: Jump and dash cancellable, can dash cancel in the air as well to perform an air dash
+* Side B: Jump cancellable at any point [future plans]
+* Down B: Faster, has a hitbox coming back that sends in
+* Up B: Can air dodge cancel the startup
+* Other 1: Has 3 jumps
+* Other 2: Flips the bird
+
+# Ganondorf
+
+<img src="https://github.com/user-attachments/assets/4932b65b-af20-4e03-9d62-bf06214d8fd5" width="200">
+
+* Quirk 1: Neutral B activates sword mode. All smash attacks and aerials become sword versions. Without his sword, they are brawler versions.
+* Quirk 2: Ganon now has a shorter Peach float, the same way Peach uses hers, if used, he can no longer use Up B 1, but can use float after Up B 1
+* Jab: Stretches and hits further
+* Forward Tilt: Stretches and hits further
+* Down Tilt: Stretches and hits further, the foot sends in, the leg sends up
+* Up Tilt: Faster Captain Falcon Up Tilt with less lag
+* Dash Attack: Full armor
+* (NEW) Brawler Forward Smash: Smash 4 Forward Smash, slow and powerful
+* Sword Forward Smash: Faster but less kill power
+* (NEW) Brawler Down Smash: Snake’s down smash
+* Sword Down Smash: Original down smash
+* (NEW) Brawler Up Smash: Planned to be Smash 4 up smash
+* Sword Up Smash: Original up smash
+* Neutral Air: Slightly faster
+* (NEW) Sword Neutral Air: Ike Neutral Air
+* (NEW) Sword Forward Air: A variation of Ike forward air
+* (NEW) Sword Back Air: Slow and strong Cloud back air
+* (NEW) Sword Up Air: Corrin up air
+* (NEW) Sword Down Air: Pyra down air
+* Neutral B: In brawler mode, quickly pulls the sword. In sword mode, throws the sword in a steep arc, the sword will hit multiple times and travels slowly through the air
+* Side B: Has some armor, actionable immediately after the damage, heals Ganon
+* Aerial Side B: the slam slows down the opponent for a moment, giving Ganon more time to react to their option
+* Down B: Continues going forever, can cancel with a jump at any time or by pressing B to end it normally, the tipper of the foot reflects projectiles and Ganon has strong armor during the kick. If you press the stick down while in the air, Ganon will immediately transition into the downwards kick
+* (NEW) Up B 1: Ganon now uses his dark magic to float towards a direction, the startup is invulnerable, can be angled in 8 different directions, and can be used to fade back. Ganon has to touch the ground to get it back. It does not put him in special fall, so he can use Up B 2 afterwards
+* Up B 2: The original Up B
+* Grab: Stretchy and reaches further
+* Throws: Up throw is a kill throw. Back throw sends at a fixed angle, cancels earlier, and does not turn Ganon around. Forward throw sends at a low angle for tech chases. Down throw has better combo potential.
+* Other 1: Spin taunt has a hitbox
+
+# Wario
+
+<img src="https://github.com/user-attachments/assets/f0479359-6fd6-49f9-bdcf-3c8cbeb4dc6f" width="200">
+
+* Quirk 1: Wectoring from Smash 4 3DS makes a return as a real mechanic. While Wario is facing towards the stage, the player can hold in the direction of the stage after being hit to “Wector” back in that direction. Can use to survive longer than normal in some scenarios
+* Forward Tilt: Stretches to reach further, has a windbox when pulling back in
+* Down Tilt: Always trips, if you hold Attack, the finger will stay there, keeping the move active
+* Up Tilt: 4 hit multihit
+* Dash Attack: Instantly moves Wario to the end
+* Forward Smash: If Attack is held after the punch comes out, he will continue punching immediately until Attack is let go
+* Down Smash: Now lasts for 4 seconds, can move during the move but can never cancel it
+* Up Smash: Piranha Plant up smash
+* Neutral Air: Now a multihit that hits many times
+* Forward Air: Foot grows to size of body, adjusted to be a wall of pain angle
+* Back Air: Head grows very large
+* Up Air: Faster, hands grow very large
+* Down Air: Wario torpedo’s downwards, spikes, jump cancellable if he still has a jump
+* Neutral B: Wario now has a .2% chance per bite to swallow and instakill the opponent
+* Side B: Bike is now insanely fast, instant bike turnaround, can jump with the bike, can turn the bike around in air. No cooldown on getting another bike after it is destroyed. 
+* Up B: Cinematic big finisher, slower but hits way harder on final hit for a kill move. Raises him higher in the air.
+* Throws: Up throw has less end lag and less kb for better combos. Forward throw sends at low angle for tech chase. Down throw buries. Can move while using back throw.
+
+# R.O.B.
+
+<img src="https://github.com/user-attachments/assets/516a686e-df0e-4155-9db3-66ee74c68fc3" width="200">
+
+* Quirk 1: This is the bury character
+* (NEW) Jab 3: Old laser forward smash
+* Up Angled Forward Tilt: Spikes
+* Forward Tilt: Buries
+* Up Tilt: Faster, scoop hitbox
+* Down Tilt: Higher trip chance
+* Dash Attack: Faster, buries
+* Forward Smash: A Side B variation that is very fast and spins ROB in the direction he uses it, can be canceled into other moves, reflects
+* Down Smash: A multihit that rises ROB in the air with strong hits on his arms, launches up now, when landing back down on the ground it has a hitbox that buries
+* Up Smash: Better scoop, slightly faster, less kill power
+* Neutral Air: Swings around twice with a second hitbox
+* Forward Air: Quick wall of pain move
+* Back Air: Boots ROB forward more than usual, he sticks his arms out and spins around, the arms have a hitbox which bury grounded opponents
+* Up Air:  Now a faster single hit move of the last hit of Up Air, juggles and kills
+* Down Air: Boosts ROB higher in the air, buries grounded opponents
+* Neutral B: Always shoots full charged laser
+* Down B: Everytime ROB hits someone with gyro, he gets another gyro in hand
+* Up B: One small burst that raises him not very high, never runs out of these bursts, can use it to quickly turn around in the air
+* Grab: The 4th pummel buries
+* Throws: All throws bury
+* Other 1: Has a taunt that buries himself
+
+# Palutena
+
+<img src="https://github.com/user-attachments/assets/03a8011f-e0be-45f8-b141-33e5dfa31ecc" width="200">
+
+* (NEW) Jab 1: A quick frame one jab using the shield, is invincible on the arm
+* Jab 2: Regular jab
+* (NEW) Jab 3: Explosion finisher with high kill power on the explosion
+* Forward Tilt: Old faster forward smash
+* Down Tilt: Old faster down smash
+* Up Tilt: Actual scoop, faster, sends directly up
+* (NEW) Dash Attack: Shoots a beam of light from the shield that sends at a downwards angle
+* Forward Smash: Now a large explosive flame directly in front of her
+* Down Smash: Puts out the reflection board from reflect, goes further the longer charged, reflects projectiles and hits opponents multiple times and sends them up and in towards Palutena
+* Up Smash: without a doubt, goes to the top blast zone and beyond, in other words, huge
+* Neutral Air: Hits a lot of times
+* Forward Air: Has a Zelda sweet spot
+* (NEW) Back Air: Shoots a disjoint beam of light from the shield that sends in:
+* Up Air: The final hit of up air is now 3 times bigger
+* Down Air: slower and the spike is more active
+* (NEW) Neutral B: Charge for 8 seconds to gain Mega Laser. Once charged, she can shoot Mega Laser
+* (NEW) Side B: Charge for 8 seconds to gain Black Hole. Once charged, she can use Black Hole. When Black Hole is used you can press B to cancel the animation early to use Mega Laser for the full Black Hole and Mega Laser combo!
+* (NEW) Down B: When grounded, it plants a laser anchor in the ground. When Up Smash is used, it will produce a second giant beam of light from wherever the marker is placed and it will disappear. Or, use Down B again while in the air to teleport to the anchor from anywhere. 
+* Up B: No longer puts in special fall
+* Grab: Has a windbox that sucks into the grab
+* Throws: Up throw freezes, down throw combos better, and back throw kills earlier
+
+# Pac-Man
+
+<img src="https://github.com/user-attachments/assets/60b77581-34e1-4bec-aef2-367c8a6894a3" width="200">
+
+* Jab: All jabs are cancellable
+* Forward Tilt: Sends up and in
+* Down Tilt: Very fast
+* Up Tilt: Has a scoop hitbox, faster, bigger hitbox on fist
+* Dash Attack: Hold A to continue attacking and moving
+* Forward Smash: Spawns a blue ghost after the attack is over that moves forwards, this is as strong as forward smash, but sends upwards
+* Down Smash: Spawns two blue ghosts on either sides that continue moving in their directions after the move is over
+* Up Smash: Spawns a blue ghost after the attack is over that moves upwards
+* Neutral Air: Is now a multi-hit with a single hit finisher
+* Forward Air: Faster with an improved wall of pain angle
+* Up Air: Slightly faster and can reflect projectiles
+* Down Air: The last hit spikes
+
 
