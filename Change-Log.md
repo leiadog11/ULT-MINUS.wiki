@@ -1,6 +1,5 @@
 
-![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/98085597-248c-45ad-acb8-91b700d6f887/dde4jbm-fd735840-4e0a-4ee4-ab37-c24ea9ec1ec1.png/v1/fill/w_843,h_948/23_ganondorf___super_smash_bros__ultimate_by_elevenzm_dde4jbm-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTY2OSIsInBhdGgiOiJcL2ZcLzk4MDg1NTk3LTI0OGMtNDVhZC1hY2I4LTkxYjcwMGQ2Zjg4N1wvZGRlNGpibS1mZDczNTg0MC00ZTBhLTRlZTQtYWIzNy1jMjRlYTllYzFlYzEucG5nIiwid2lkdGgiOiI8PTE0ODQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.F72Ke7U9SqE-P9POP-c2evNVYqDZH3dSzrRW0PJQ68U)
-
+<img src="https://github.com/user-attachments/assets/cc2eaecf-41be-4dcb-8ac9-79d7a025e1e1" width="48">
 # Universal Changes
 * All DAFT’s have 1 kb
 * No regular grabs can connect in the air
