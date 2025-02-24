@@ -10,7 +10,8 @@
 
 # Luigi
 
-<img src="https://github.com/user-attachments/assets/4f545562-ad44-4473-8df1-cd3d0167272f" width="200"> <br />
+<img src="https://github.com/user-attachments/assets/4f545562-ad44-4473-8df1-cd3d0167272f" width="200">
+<br />
 
 * Quirk 1: All specials and smash attacks have a chance to misfire
 * Quirk 2: Shielding provides a negative zone around Luigi which slows and damages enemies inside it
