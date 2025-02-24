@@ -1,1 +1,2 @@
-Welcome to the ULT-MINUS wiki!
+# Latest Version: 0.2.2-alpha
+# Character Count: 14
