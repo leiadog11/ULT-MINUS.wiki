@@ -8,6 +8,10 @@
 * Dash dancing is frame 1
 * Character select preservation
 
+# Mario
+
+<img src="https://github.com/user-attachments/assets/02b9beb7-7f46-4a2a-9514-d91ecc1203f8" width="200">
+
 # Luigi
 
 <img src="https://github.com/user-attachments/assets/4f545562-ad44-4473-8df1-cd3d0167272f" width="200">
@@ -163,6 +167,9 @@
 * Throws: Up throw is a kill throw. Back throw sends at a fixed angle, cancels earlier, and does not turn Ganon around. Forward throw sends at a low angle for tech chases. Down throw has better combo potential.
 * Other 1: Spin taunt has a hitbox
 
+# Mr. Game and Watch
+<img src="https://github.com/user-attachments/assets/ec5366f5-d724-4df5-9fb1-bc9439b73358" width="200">
+
 # Wario
 
 <img src="https://github.com/user-attachments/assets/f0479359-6fd6-49f9-bdcf-3c8cbeb4dc6f" width="200">
@@ -253,5 +260,13 @@
 * Forward Air: Faster with an improved wall of pain angle
 * Up Air: Slightly faster and can reflect projectiles
 * Down Air: The last hit spikes
+
+# Bayolegga
+
+<img src="https://github.com/user-attachments/assets/37bc00b6-ebe2-492c-99f8-66dd77763446" width="200">
+
+# Ridley
+
+<img src="https://github.com/user-attachments/assets/8a520833-8fef-4331-8a9d-457517301a01" width="200">
 
 
