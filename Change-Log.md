@@ -1,1 +1,1 @@
-https://www.google.com/imgres?q=world&imgurl=https%3A%2F%2Fwww.astronomy.com%2Fuploads%2F2023%2F10%2Fthe-earth.jpg&imgrefurl=https%3A%2F%2Fwww.astronomy.com%2Fscience%2Fearth-future-how-the-world-might-end-eventually%2F&docid=MGflBRsQene1BM&tbnid=hiQMCe5juNzdkM&vet=12ahUKEwiwscW9id2LAxW7BDQIHep4JjAQM3oECGkQAA..i&w=2048&h=2048&hcb=2&ved=2ahUKEwiwscW9id2LAxW7BDQIHep4JjAQM3oECGkQAA
+f
