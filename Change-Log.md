@@ -170,6 +170,21 @@
 # Mr. Game and Watch
 <img src="https://github.com/user-attachments/assets/ec5366f5-d724-4df5-9fb1-bc9439b73358" width="200">
 
+* Forward Tilt: Throws the chair
+* Down Tilt: Moves Game and Watch forward and stays out if holding A
+* (NEW) Up Tilt: Brawl up tilt with flag
+* Dash Attack: 100% trip, cancel on hit
+* Forward Smash: Shoots a fireball
+* Down Smash: Bigger, always buries
+* Up Smash: Shoots out a pile of food
+* Forward Air: Leaves the bomb in place, bomb explodes when someone is near it
+* (NEW) Forward Air 2: While bomb is out, he attacks with credit card
+* (NEW) Back Air: Swings flag in an arc behind him to launch up
+* (NEW) Up Air: Holds key up to replicate Link up air
+* (NEW) Down Air: His up air but down, spikes
+* Throws: Down throws lays on ground, up throw sends straight up
+* Other: Bell taunts and get up attacks paralyze
+
 # Wario
 
 <img src="https://github.com/user-attachments/assets/f0479359-6fd6-49f9-bdcf-3c8cbeb4dc6f" width="200">
@@ -260,13 +275,48 @@
 * Forward Air: Faster with an improved wall of pain angle
 * Up Air: Slightly faster and can reflect projectiles
 * Down Air: The last hit spikes
+* (NEW) Neutral B: Monado Fruit. Shulk Monado menu for items. Can pick between Melon, Apple, Galaxian (Random Chance for: Galaga Item), Bell, and Key. All on cooldowns once selected. 
+* Side B: Travels through the blast zones to go to the opposite sides
+* Down B: Hydrant spikes, stays until destroyed
+* Grab: Slower, active, full armor
+* Throws: Down throw sets up for tech chase, back throw kills easier and gives orange, up throw spawns trampoline, forward throw gives cherry
 
 # Bayolegga
 
 <img src="https://github.com/user-attachments/assets/37bc00b6-ebe2-492c-99f8-66dd77763446" width="200">
 
+* Quirk: Bayonetta lost her upper body in a freak accident, she lives on as only a pair of legs. She cannot speak, grab, throw, or double jump because of her lack of certain appendages. 
+* Forward Tilt: Only forward tilt 3, kills
+* Forward Air: Only forward air 3, hits harder, spikes on sweet spot
+* Back Air: Slightly faster
+* Up Air: Spins way faster
+* Grab: Can't grab
+
 # Ridley
 
 <img src="https://github.com/user-attachments/assets/8a520833-8fef-4331-8a9d-457517301a01" width="200">
+
+* Quirk 1: Way bigger and heavier
+* Quirk 2: At 100%, he gains a purple aura, some moves will become different
+* Jab 2: Cancellable 
+* Jab 3: (AURA): Crumples
+* Rapid Jab: Poisons
+* Forward Tilt: Crumples on sweet spot
+* Down Tilt: Faster, less end lag, more hitstun
+* Up Tilt: Multihit, more hitstun, faster
+* Dash Attack: Less end lag, sends up and in (AURA): Crumples
+* Forward Smash: (AURA): 3 hits that chain in front of him
+* Down Smash: Spikes on wings, faster
+* Up Smash: Tipper hitbox on the way down
+* Neutral Air: Multihit with pop up at the end on tail
+* (NEW) Forward Air: Quick swipe forward with claw, upwards angle, strong downwards angle on way down
+* Back Air: (AURA): Faster
+* Up Air: Faster, sends at lower angle, can hold and then release for up air 2 after first hit
+* (NEW) Up Air 2: Big hitting move, Ridley will extend his wings and screech
+* (NEW) Down Air: Scratches downward, 2 hit moves where second scratch spikes
+* (NEW) Up B: Faster, better angles, can use 3 in the air, multihit with launching final hit, can cancel during the dash
+* Throws: Down throw slams twice and then puts the opponent back into the grab
+* Other 1: 5 jumps
+* Other 2: Running has a hitbox
 
 
