@@ -8,7 +8,7 @@
 * Dash dancing is frame 1
 * Character select preservation
 
-![Luigi](https://github.com/user-attachments/assets/4f545562-ad44-4473-8df1-cd3d0167272f =250x)
+<img src="https://github.com/user-attachments/assets/4f545562-ad44-4473-8df1-cd3d0167272f" width="200">
 
 # Luigi
 * Quirk 1: All specials and smash attacks have a chance to misfire
@@ -41,7 +41,7 @@
 * Other 3: Side taunt can be used in the air with a spike hitbox, you can also move while using side taunt and can cancel anytime
 * Other 4: Down taunt buries on stage
 
-![Captain Falcon](https://github.com/user-attachments/assets/e6c67d5b-f9d5-49b1-b31b-469741c6b736 =250x)
+<img src="https://github.com/user-attachments/assets/e6c67d5b-f9d5-49b1-b31b-469741c6b736" width="200">
 
 # Captain Falcon
 * Rapid Jab: Cut Scene, finisher increased kill power
