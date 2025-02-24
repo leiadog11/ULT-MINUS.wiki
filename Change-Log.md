@@ -65,4 +65,31 @@
 * Throws: Send in the opposite directions
 * Other 1: Has 3 jumps
 
+# Jigglypuff
+
+<img src="https://github.com/user-attachments/assets/d2a0c0c2-159c-4014-93af-499624cfdde8" width="200">
+
+* Quirk 1: 200 unit item grab range in air and ground
+* Jab 2: Stuns
+* Down Tilt: Faster, larger hitbox, disgusting angle
+* Up Tilt: Better scoop, less kb
+* Dash Attack: Makes puff trip on hit, bounces off shield, more kill power on strong hit
+* Forward Smash: The longer it is charged, the further she launches
+* (NEW) Down Smash: Inflates and hits opponents with full body. The longer charged, the bigger she gets
+* Up Smash: Full invulnerability on release
+* (NEW) Neutral Air: Inflates body to hit opponents, very fast, sends up with low kb
+* (NEW) Forward Air: Old nair
+* Back Air: Does not turn around, faster
+* (NEW) Up Air: Spins her legs around like a helicopter, multihit with strong finisher, raises her in the air slightly
+* Down Air: Hold Attack to continue drilling
+* (NEW) Neutral B: Metronome. Chooses a random thing to do when used. Can give items, can do something else!
+* Side B: Double the speed, half the shield damage
+* Down B: Heals
+* (NEW) Down B While Asleep: Sleep Talk. Chooses a random grounded move or special and uses it. Wakes Puff up.
+* Up B: Keeps momentum when used [future plans]
+* Up Throw: Cutscene, very little kb and end lag
+* Down Throw: Lays
+* Other 1: When Puff rises with shield break, there is now an insta kill hitbox on it
+* Other 2: Can move around during deflate taunt and cancel at any time
+
 
