@@ -1,5 +1,5 @@
 
-![World](https://github.com/user-attachments/assets/208a14a3-0064-4257-822f-a9d89ef2bbe3 | width=100)
+![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/98085597-248c-45ad-acb8-91b700d6f887/dde4jbm-fd735840-4e0a-4ee4-ab37-c24ea9ec1ec1.png/v1/fill/w_843,h_948/23_ganondorf___super_smash_bros__ultimate_by_elevenzm_dde4jbm-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTY2OSIsInBhdGgiOiJcL2ZcLzk4MDg1NTk3LTI0OGMtNDVhZC1hY2I4LTkxYjcwMGQ2Zjg4N1wvZGRlNGpibS1mZDczNTg0MC00ZTBhLTRlZTQtYWIzNy1jMjRlYTllYzFlYzEucG5nIiwid2lkdGgiOiI8PTE0ODQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.F72Ke7U9SqE-P9POP-c2evNVYqDZH3dSzrRW0PJQ68U)
 
 # Universal Changes
 * All DAFT’s have 1 kb
