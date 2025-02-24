@@ -1,16 +1,17 @@
+# Universal Changes
 
 <img src="https://github.com/user-attachments/assets/cc2eaecf-41be-4dcb-8ac9-79d7a025e1e1" width="200">
 
-# Universal Changes
 * All DAFT’s have 1 kb
 * No regular grabs can connect in the air
 * Parry reflects projectiles
 * Dash dancing is frame 1
 * Character select preservation
 
+# Luigi
+
 <img src="https://github.com/user-attachments/assets/4f545562-ad44-4473-8df1-cd3d0167272f" width="200">
 
-# Luigi
 * Quirk 1: All specials and smash attacks have a chance to misfire
 * Quirk 2: Shielding provides a negative zone around Luigi which slows and damages enemies inside it
 * Jab 2: Cancellable
@@ -41,9 +42,10 @@
 * Other 3: Side taunt can be used in the air with a spike hitbox, you can also move while using side taunt and can cancel anytime
 * Other 4: Down taunt buries on stage
 
+# Captain Falcon
+
 <img src="https://github.com/user-attachments/assets/e6c67d5b-f9d5-49b1-b31b-469741c6b736" width="200">
 
-# Captain Falcon
 * Rapid Jab: Cut Scene, finisher increased kill power
 * Forward Tilt: Hit cancellable
 * Down Tilt: Disgusting angle
