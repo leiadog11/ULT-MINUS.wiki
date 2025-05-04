@@ -7,6 +7,7 @@
 * Parry reflects projectiles
 * Dash dancing is frame 1
 * Character select preservation
+* DANGER: If you stall off the stage for 12 seconds, receive a DANGER penalty where you begin taking damage until you die at 200%. Land back on the stage to reset!
 
 # Mario
 
