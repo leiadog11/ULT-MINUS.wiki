@@ -189,6 +189,24 @@
 * Throws: Up throw is a kill throw. Back throw sends at a fixed angle, cancels earlier, and does not turn Ganon around. Forward throw sends at a low angle for tech chases. Down throw has better combo potential.
 * Other 1: Spin taunt has a hitbox
 
+# Zelda
+<img src="https://github.com/user-attachments/assets/0af99d9f-5479-4d9b-820c-78cce517c784" width="200">
+
+* (NEW) Jab: Kicking Jab, sends at diagonal up combo with lots of hit stun, charges foot meter 
+* Forward Tilt: Slightly faster, less lag, sweet spot that crumples
+* Down Tilt: Pops up on grounded, spikes in air, charges foot meter
+* Up Tilt: Faster, more hit stun
+* Dash Attack: Sends up and in with high chance to trip
+* (NEW) Up Smash: Explosion Up Air
+* (NEW) Neutral Air: Abstinence kick with sweet spot on toes, charges foot meter
+* Forward Air: Sweet spot the entire time, charges foot meter
+* Back Air: Sweet spot the entire time, charges foot meter
+* (NEW) Up Air: Old Up Smash in the air
+* (NEW) Down Air: Kazuya diving down air with sweet spot on toe, charged foot meter
+* Neutral B: Hold B to continue spinning
+* Up B: Faster, can act out of it, as many as she wants
+* Throws: Up throw throws up and then spikes back down, back throw kills earlier, down throw buries
+
 # Mr. Game and Watch
 <img src="https://github.com/user-attachments/assets/ec5366f5-d724-4df5-9fb1-bc9439b73358" width="200">
 
@@ -199,6 +217,7 @@
 * Forward Smash: Shoots a fireball
 * Down Smash: Bigger, always buries
 * Up Smash: Shoots out a pile of food
+* (NEW) Neutral Air: Briefly transform into the Octopus dealing large damage on entire body, leaves in special fall
 * Forward Air: Leaves the bomb in place, bomb explodes when someone is near it
 * (NEW) Forward Air 2: While bomb is out, he attacks with credit card
 * (NEW) Back Air: Swings flag in an arc behind him to launch up
@@ -206,6 +225,23 @@
 * (NEW) Down Air: His up air but down, spikes
 * Throws: Down throws lays on ground, up throw sends straight up
 * Other: Bell taunts and get up attacks paralyze
+
+# Pit
+<img src="https://github.com/user-attachments/assets/da88a528-5d57-4c0f-aea0-1ffb53704f3c" width="200">
+
+* Jab 3: Can cancel
+* (NEW) Forward Tilt: First hit of Old Forward Smash
+* (NEW) Down Tilt: A quick slide that cancels on hit
+* Up Tilt: Less KB and more hit stun
+* Dash Attack: Sends up and in
+* (NEW) Forward Smash: Brawl Side B multi-hit, moves Pit forwards
+* Up Smash: Better Scoop
+* Neutral Air: Hold A to continue spinning, jump cancel, no landing lag
+* Forward Air: Throws his weapon further, pulls them in on final hit, can cancel earlier
+* Up Air: Boosts Pit up slightly, connects better
+* Down Air: Slower and more active
+* (NEW) Neutral B: Slower arrow that can be controlled easier, is a multi-hit, and stays out longer. Fully charged Up Arrow will spawn a large beam of light on Pit.
+* Throws: Pit is launched up with the opponent on up throw.
 
 # Wario
 
