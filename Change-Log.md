@@ -240,8 +240,8 @@
 * Forward Air: Throws his weapon further, pulls them in on final hit, can cancel earlier
 * Up Air: Boosts Pit up slightly, connects better
 * Down Air: Slower and more active
-* (NEW) Neutral B: Slower arrow that can be controlled easier, is a multi-hit, and stays out longer. Fully charged Up Arrow will spawn a large beam of light on Pit.
-* Throws: Pit is launched up with the opponent on up throw.
+* (NEW) Neutral B: Slower arrow that can be controlled easier, is a multi-hit, and stays out longer. Fully charged Up Arrow will spawn a large beam of light on Pit
+* Throws: Pit is launched up with the opponent on up throw
 
 # Wario
 
