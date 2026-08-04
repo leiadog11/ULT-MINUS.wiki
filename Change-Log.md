@@ -2,7 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/cc2eaecf-41be-4dcb-8ac9-79d7a025e1e1" width="200">
 
-* All DAFT’s have 1 kb
+* All DAFT’s have 1 knockback
 * No regular grabs can connect in the air
 * Parry reflects projectiles
 * Dash dancing is frame 1
@@ -28,7 +28,7 @@
 * Back Air: Boosts him forward in the air, cancelable 
 * Up Air: Bigger, faster, fire spike on the end of the kick
 * (NEW) Down Air: Spin from Galaxy in the air, boosts him up slightly, fast, good kill power on the side
-* Neutral B: Chance to be an iceball that will freeze the enemy
+* Neutral B: Chance to be an ice ball that will freeze the enemy
 * Other 1: Pummel gains coins
 * Other 2: Footstool spikes and gives coin
 * Other 3: Crouch keeps momentum and slides across ground
@@ -60,7 +60,7 @@
 * Quirk 1: All specials and smash attacks have a chance to misfire
 * Quirk 2: Shielding provides a negative zone around Luigi which slows and damages enemies inside it
 * Jab 2: Cancelable
-* Forward Tilt: set kb forward
+* Forward Tilt: set knockback forward
 * Down Tilt: Full crumples if 3 are hit in quick succession
 * Up Tilt: Faster
 * Dash Attack: Hold Attack to continue
@@ -118,12 +118,12 @@
 * Quirk 1: 200 unit item grab range in air and ground
 * Jab 2: Stuns
 * Down Tilt: Faster, larger hitbox, disgusting angle
-* Up Tilt: Better scoop, less kb
+* Up Tilt: Better scoop, less knockback
 * Dash Attack: Makes puff trip on hit, bounces off shield, more kill power on strong hit
 * Forward Smash: The longer it is charged, the further she launches
 * (NEW) Down Smash: Inflates and hits opponents with full body. The longer charged, the bigger she gets
 * Up Smash: Full invulnerability on release
-* (NEW) Neutral Air: Inflates body to hit opponents, very fast, sends up with low kb
+* (NEW) Neutral Air: Inflates body to hit opponents, very fast, sends up with low knockback
 * (NEW) Forward Air: Old nair
 * Back Air: Does not turn around, faster
 * (NEW) Up Air: Spins her legs around like a helicopter, multihit with strong finisher, raises her in the air slightly
@@ -133,7 +133,7 @@
 * Down B: Heals
 * (NEW) Down B While Asleep: Sleep Talk. Chooses a random grounded move or special and uses it. Wakes Puff up.
 * Up B: Keeps momentum when used
-* Throws: Up throw slow cutscene with very little knock back and end lag, down throw lays
+* Throws: Up throw slow cut scene with very little knock back and end lag, down throw lays
 * Other 1: When Puff rises with shield break, there is now an insta-kill hitbox on it
 * Other 2: Can move around during deflate taunt and cancel at any time
 
@@ -142,9 +142,20 @@
 <img src="https://github.com/user-attachments/assets/e46875e2-0bf3-4df2-a596-81e590b3addc" width="200" />
 
 * Jab 2: Cancelable, faster/spammable, second hit pops up and slightly forward
+* (NEW) Forward Tilt: Kiss blow heart attack sideways that has a chance to put the opponent to sleep, if it does it spawns an edible peach
 * Down Tilt: A little faster, slightly slides forward
+* Dash Attack: Fast burst option, moves far, can cancel and keep momentum
 * Up Tilt: Barely pops up, lots of hitstun, chance to sleep, if it does spawns edible peach
+* Down Smash: Reflects projectiles, larger, pulls in
+* Up Smash: Slightly bigger and faster
+* Neutral Air: Very weak knockback fro combos, can cancel into side b on hit
 * Forward Air: Hold Attack to charge in the air, when fully charged, the sweet spot will freeze and spike the enemy
+* Down Air: Faster, less end lag, bigger, more hitstun
+* (NEW) Neutral B: Toad is spawned at Peach's position on the ground. Press A to have him punch, press B to have him spray but then despawn. In the air she pulls him out for a quick spray. Toads spray has a chance to sleep on a final hit
+* (NEW) Down B: In the air she drops Toad like hydrant, he spikes
+* Up B: In the air, it opens the umbrella. From here Peach can press Jump to jump cancel, B to close the umbrella and Up B to do the rising attack. From the ground it does the rising attack, she can do as many rising attacks as she wants
+* Throws: Forward throw is a kill throw, act quicker out of back throw and sends at low angle, up throw sends up and forward to a lower angle
+* Other 1: Sing taunt has small hitbox that sleeps grounded opponents
 
 # Pichu
 
@@ -156,7 +167,7 @@
 * Jab: Briefly stuns
 * Forward Tilt: More kill power
 * Down Tilt: Less knock back growth
-* Neutral B: Aerial version now stays in place for some time. Only allowed 3 at once.
+* Neutral B: Aerial version now stays in place for some time. Only allowed 3 at once
 * (NEW) Side B: Volt Tackle. Charges electricity and then zips forwards as a ball of electricity, multi hitting and then leading into a strong final hit
 * Up B: No longer puts in special fall, one quick zip per input
 * Throws: All throws have low knock back except back throw is a kill throw
@@ -229,10 +240,10 @@
 * (NEW) Up Smash: Has a fiery scoop before the explosion hit that is cancelable by anything during the scoop
 * Neutral Air: Second hit boosts him up in the air slightly, way less landing lag and more hitstun on first hit
 * Forward Air: Faster
-* Back Air: Hold Attack to not turn around
+* (NEW) Side B: Pyra side b but Roy can still attack with his sword while its out
 * (NEW) Down B: Grounded - Retreat Roll - Invincible quick retreat roll with a pop up hitbox that rolls backwards but keeps him facing in the direction he was facing after standing back up. Can quickly act after it. Air - Dive Slash - A quick arc slash downwards which will move him diagonally down the direction he is facing quickly and send down and to the left of where his facing. The ending of it boosts him up slightly. Can quickly act after the slice.
 * Up B: Can cancel any move out of Up B and gets a second Up B
-* Throws: Roy can act way faster out of ALL throws, forward throw a more ugly angle, down throw always available for a combo, up throw more reliable kill option
+* Throws: Roy can act way faster out of ALL throws, forward throw has an uglier angle, down throw always available for a combo, up throw more reliable kill option
 * Other 1: Up Taunt holds Pyra's body
 
 # Zelda
@@ -294,7 +305,7 @@
 * Down Air: Slower and more active
 * (NEW) Neutral B: Slower arrow that can be controlled easier, is a multi-hit, and stays out longer. Fully charged Up Arrow will spawn a large beam of light on the opponent
 * (NEW) Down B: Equips the shields around him, (CURRENTLY NO REFLECTOR), removes after 8 seconds, recharges slowly when unequipped. Can press Down B again to unequip. Can act and move freely while shields are equipped
-* (NEW) Up B: Flight from Brawl that lasts forever and can use as much as wants. Cancel moves out of it, press Special/B to stop.
+* (NEW) Up B: Flight from Brawl that lasts forever and can use as much as wants. Cancel moves out of it, press Special/B to stop
 * Throws: Up Throw launches Pit up with the opponent
 * Other 1: Hitbox on Up Taunt with strong sweet spot
 
@@ -318,7 +329,8 @@
 * Neutral B: Wario now has a .2% chance per bite to swallow and insta-kill the opponent
 * Side B: Bike is now insanely fast, instant bike turnaround, can jump with the bike, can turn the bike around in air. No cooldown on getting another bike after it is destroyed. 
 * Up B: Cinematic big finisher, slower but hits way harder on final hit for a kill move. Raises him higher in the air.
-* Throws: Up throw has less end lag and less kb for better combos. Forward throw sends at low angle for tech chase. Down throw buries. Can move while using back throw.
+* Throws: Up throw has less end lag and less knockback for better combos. Forward throw sends at low angle for tech chase. Down throw buries. Can move while using back throw.
+* Other 1: Can throw it back (BIG KNOCKBACK)
 
 # R.O.B.
 
@@ -344,7 +356,7 @@
 * Up B: One small burst with low vertical movement but a quick horizontal movement option, never runs out of these bursts, can use it to quickly turn around in the air
 * Grab: The 4th pummel buries
 * Throws: All throws bury
-* Other 1: Has a taunt that buries himself
+* Other 1: Can bury himself
 
 # Palutena
 
@@ -358,7 +370,7 @@
 * Up Tilt: Actual scoop, faster, sends directly up
 * (NEW) Dash Attack: Shoots a beam of light from the shield that sends at a downwards angle
 * Forward Smash: Now a large explosive flame directly in front of her
-* Down Smash: Puts out the reflection board from reflect, goes further the longer charged, reflects projectiles and hits opponents multiple times and sends them up and in towards Palutena
+* Down Smash: Puts out the reflection board from reflect, goes further the longer charged, reflects projectiles and hits opponents multiple times and sends them up and in towards Palutena. Gets destroyed when reflected
 * Up Smash: without a doubt, goes to the top blast zone and beyond, in other words, huge
 * Neutral Air: Hits a lot of times
 * Forward Air: Has a Zelda sweet spot
@@ -454,11 +466,13 @@
 * Forward Tilt: Pulls in, can cancel on hit, applies curse
 * Down Tilt: Faster and less end lag, curse and stun move
 * Up Tilt: Bigger and better scoop
+* Dash Attack: Faster and less end lag, curse and stun move
 * Down Smash: Tons of shield stun, curse and stun move
 * Up Smash: Better scoop
 * Neutral Air: Way Faster
-* Forward Air: Top part of Forward Air hitbox, way bigger
+* Forward Air: Top part of Forward Air hitbox is way bigger
 * Back Air: Somehow bigger
 * Up Air: 40% chance to spike
 * Down Air: Full breaks shield, curse and stun move on grounded opponent
 * Neutral B: Down Gun every hit spikes, mid hit box always send into tumble
+* (NEW) Side B: Final Smash Dash, only goes forward can act out of it quick, has a popup hitbox on it, keeps his momentum if jump cancels
