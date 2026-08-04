@@ -392,7 +392,7 @@
 * Forward Tilt: Sends up and in
 * Down Tilt: Very fast
 * Up Tilt: Has a scoop hitbox, faster, bigger hitbox on fist
-* Dash Attack: Hold A to continue attacking and moving
+* Dash Attack: Hold A to continue attacking and moving, can go off the stage and travel through the blast zones to go to the opposite side
 * Forward Smash: Spawns a blue ghost after the attack is over that moves forwards, this is as strong as forward smash, but sends upwards
 * Down Smash: Spawns two blue ghosts on either sides that continue moving in their directions after the move is over
 * Up Smash: Spawns a blue ghost after the attack is over that moves upwards
