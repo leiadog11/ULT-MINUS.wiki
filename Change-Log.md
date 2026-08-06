@@ -14,7 +14,6 @@
 <img src="https://github.com/user-attachments/assets/02b9beb7-7f46-4a2a-9514-d91ecc1203f8" width="200">
 
 * Quirk 1: When Mario is about to die once per stock, he will cancel his knockback and instead shrink down to small Mario
-* Quirk 2: Mario has a coin counter, when he reaches 100 coins, he will gain a new stock
 * Jab 2: Cancelable
 * Forward Tilt: Pops up
 * Down Tilt: Spikes
