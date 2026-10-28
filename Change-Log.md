@@ -245,27 +245,6 @@
 * Throws: Roy can act way faster out of ALL throws, forward throw has an uglier angle, down throw always available for a combo, up throw more reliable kill option
 * Other 1: Up Taunt holds Pyra's body
 
-# Zelda
-
-<img src="https://github.com/user-attachments/assets/0af99d9f-5479-4d9b-820c-78cce517c784" width="200">
-
-* (NEW) Jab: Kicking Jab, sends at diagonal up combo with lots of hit stun, charges Foot Meter 
-* Forward Tilt: Slightly faster, less lag, sweet spot that crumples
-* Down Tilt: Pops up on grounded, spikes in air, charges Foot Meter
-* Up Tilt: Faster, more hit stun
-* Dash Attack: Sends up and in with high chance to trip
-* (NEW) Forward Smash: Phantom Knight Kick, charges Foot Meter
-* (NEW) Down Smash: Fox Down Smash, charges Foot Meter
-* (NEW) Up Smash: Explosion Up Air
-* (NEW) Neutral Air: Abstinence kick with sweet spot on toes, charges Foot Meter
-* Forward Air: Sweet spot the entire time, charges Foot Meter
-* Back Air: Sweet spot the entire time, charges Foot Meter
-* (NEW) Up Air: Old Up Smash in the air
-* (NEW) Down Air: Kazuya diving down air with sweet spot on toe, charges Foot Meter
-* Neutral B: Hold Special/B to continue spinning
-* Up B: Faster, can act out of it, as many as she wants
-* Throws: Up throw throws up and then spikes back down, back throw kills earlier, down throw lays
-
 # Mr. Game and Watch
 
 <img src="https://github.com/user-attachments/assets/ec5366f5-d724-4df5-9fb1-bc9439b73358" width="200">
