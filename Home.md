@@ -1,2 +1,2 @@
-# Latest Version: 0.6.0-alpha
+# Latest Version: 0.6.2-alpha
 # Character Count: 20
